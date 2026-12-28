@@ -1,12 +1,14 @@
 <p align="center">
-  <img src="./banner.svg" width="100%" alt="Soufiane Filali, ingénierie IA, en stage chez Stepwize">
+  <img src="./banner.svg" width="100%" alt="Soufiane Filali, AI Engineer, en stage chez Stepwize">
 </p>
 
 ### À propos
 
-En stage chez Stepwize, je conçois des agents IA et des outils d'automatisation pour des équipes réelles.
+AI Engineer en stage chez Stepwize. Je conçois des agents IA et des outils d'automatisation utilisés chaque jour par de vraies équipes : tri et résumé d'informations, préparation de documents, outils internes branchés sur les modèles de langage.
 
-Ma règle : un agent prépare, un humain valide, ensuite seulement l'agent agit.
+Ce qui m'intéresse le plus : rendre ces agents fiables. Un agent utile sait ce qu'il a le droit de faire, montre ce qu'il s'apprête à faire et laisse un humain valider avant toute action qui compte.
+
+À côté, je construis mes propres projets autour des serveurs MCP, de la sécurité des agents (injection de prompt, permissions minimales) et du web en 3D.
 
 ### Activité
 
